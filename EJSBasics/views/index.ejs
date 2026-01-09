@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="/style.css">
+  <meta charset="utf-8"/>
+
+  <title><%= title %></title>
+</head>
+<body>
+  <%- include("partials/header", { title, activePage }) %>
+
+  <div class="container">
+  <h1><%= title %></h1>
+  </div>
+
+  <%- include("partials/footer") %>
+
+</body>
+</html>
